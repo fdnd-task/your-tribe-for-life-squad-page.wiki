@@ -18,21 +18,21 @@ Deze leertaak wordt behandeld in sprint 13. Er worden verschillende workshops aa
 
 ### Week 1
 
-- [Sprint Planning](sprint-planning.md) - Maandag
-- [Live Rendering](live-rendering.md) - Woensdag
-- [Code & Design Review](code-design-review-week-1.md) - Vrijdag
+- [Sprint Planning](https://github.com/fdnd-task/your-tribe-for-life-squad-page/wiki/Sprint-planning) - Maandag
+- [Live Rendering](https://github.com/fdnd-task/your-tribe-for-life-squad-page/wiki/Live-rendering) - Woensdag
+- [Code & Design Review](https://github.com/fdnd-task/your-tribe-for-life-squad-page/wiki/Code-&-Design-review-week-1) - Vrijdag
 
 ### Week 2
 
-- [Prioriteren](prioriteren.md) - Maandag
-- [Creative Coding](creative-coding.md) - Woensdag
-- [Code & Design Review](code-design-review-week-2.md) - Vrijdag
+- [Prioriteren](https://github.com/fdnd-task/your-tribe-for-life-squad-page/wiki/Prioriteren) - Maandag
+- [Creative Coding](https://github.com/fdnd-task/your-tribe-for-life-squad-page/wiki/Creative-coding) - Woensdag
+- [Code & Design Review](https://github.com/fdnd-task/your-tribe-for-life-squad-page/wiki/Code-&-Design-review-week-2) - Vrijdag
 
 ### Week 3
 
-- [Core SvelteKit principes](components.md) - Maandag
-- [Wrap-up](wrapup.md) - Woensdag
-- [Retrospect](retrospect.md) - Vrijdag
+- [Core SvelteKit principes](https://github.com/fdnd-task/your-tribe-for-life-squad-page/wiki/Core-SvelteKit-principes) - Maandag
+- [Wrap-up](https://github.com/fdnd-task/your-tribe-for-life-squad-page/wiki/Wrap%E2%80%90up) - Woensdag
+- [Retrospect](https://github.com/fdnd-task/your-tribe-for-life-squad-page/wiki/Retrospect) - Vrijdag
 
 ## Bronnen:
 
