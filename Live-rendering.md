@@ -14,7 +14,7 @@ Over het weergeven van informatie uit Directus door middel van Sveltekit.
 
 Vorig jaar hebben jullie al gewerkt met dynamische data vanuit Directus. Toen met een node server.js en templates in liquid. 
 
-![alt text](../assets/image.png)
+![alt text](https://github.com/user-attachments/assets/68bdd74e-8aae-425e-8571-f0852f059e8f)
 _Herinner je deze flow nog?_
 
 Dit jaar gaan jullie aan de slag met het framework Svelte met SvelteKit. In SvelteKit is het ook mogelijk om met dynamische data van Directus, of andere API's, te werken. 
