@@ -10,9 +10,6 @@ Over Sveltekit principes en het hergebruiken van herhaalde stukken code in layou
 - Je kunt werken met `+layout.svelte`
 - Je kunt gegevens inladen met de Directus SDK in load functions
 - Je kunt werken de `lib` en deelt code op in componenten (en utilities?)
-- Je hebt een keer iets gehoord over runes in Svelte
-- Je hebt de reactivity hack in werking gezien en kunt die copy-pasten als dat nodig is
-- Je hebt een voorbeeld gezien van werken met gebruikersdata dmv. forms en actions
 
 ### Werkwijze
 
