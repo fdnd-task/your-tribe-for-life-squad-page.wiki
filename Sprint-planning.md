@@ -19,7 +19,7 @@ Jullie gaan met een nieuw team samenwerken. Om heldere afspraken te kunnen maken
 
 #### Teamafspraken (als team)
 
-- [ ] Lees de [instructies voor de squadpage leertaak](INSTRUCTIONS.md) en de sprint planning (dit bestand) allemaal zorgvuldig door
+- [ ] Lees de [instructies voor de squadpage leertaak](https://github.com/fdnd-task/your-tribe-for-life-squad-page/wiki) en de sprint planning (dit bestand) allemaal zorgvuldig door
 - [ ] Vul met elkaar de uitgebreide versie van het [teamcanvas](https://theteamcanvas.com/) in en zorg dat iedereen op de hoogte is van elkaars *personal goals* (leervragen)
 - [ ] Maak afspraken over samenwerking, je houdt je in ieder geval aan de [FDND Code Conventies](https://docs.fdnd.nl/conventies.html).
 - [ ] Leg bovenstaande zaken vast in CONTRIBUTING.md
