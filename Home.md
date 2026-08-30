@@ -1,5 +1,5 @@
 
-# Your Tribe for Life
+# Instructies leertaak Your Tribe for Life Squad Page
 
 Ontwerp en ontwikkel met een team een overzicht van jouw tribe met alle online visitekaartjes, op basis van een headless CMS en een framework.
 
