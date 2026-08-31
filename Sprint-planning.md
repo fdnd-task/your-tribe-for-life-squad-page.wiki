@@ -10,21 +10,39 @@ De eerste dag na de zomer gaan we hard aan de slag! Je gaat met een team van dri
 
 Jullie gaan met een nieuw team samenwerken. Om heldere afspraken te kunnen maken is het belangrijk direct serieus te beginnen en van elkaar te weten wat sterke kanten en leervragen zijn. Als dit bekend is kan het werk goed verdeeld worden en komt iedereen aan diens leervragen toe.
 
-#### Persoonlijke leervragen (individueel)
+#### Opdracht 1 - Persoonlijke leervragen - 10min (individueel) 
 
 - [ ] Formuleer twee of drie leervragen als uitgangspunt voor deze sprint.
 - [ ] Vraag klas- of oud teamgenoten om hulp als je er niet uitkomt.
 
-*Protip: Denk aan de gedragscriteria én aan technische uitdaging.*
+*💡 Protip: Denk aan de gedragscriteria én aan technische uitdaging.*
 
-#### Teamafspraken (als team)
+#### Opdracht 2 - Teamafspraken - 60min (als team)
 
 - [ ] Lees de [instructies voor de squadpage leertaak](https://github.com/fdnd-task/your-tribe-for-life-squad-page/wiki) en de sprint planning (dit bestand) allemaal zorgvuldig door
 - [ ] Vul met elkaar de uitgebreide versie van het [teamcanvas](https://theteamcanvas.com/) in en zorg dat iedereen op de hoogte is van elkaars *personal goals* (leervragen)
 - [ ] Maak afspraken over samenwerking, neem inspiratie aan de [FDND Code Conventies](https://docs.fdnd.nl/conventies.html).
 - [ ] Leg bovenstaande zaken vast in CONTRIBUTING.md
 
-*ProTip: Verwerk sterke kanten en jouw leervragen en maak heldere afspraken!*
+*💡 ProTip: Verwerk sterke kanten en jouw leervragen en maak heldere afspraken!*
+
+#### Opdracht 3 - Richt een projectboard in - 30min (als team)
+
+- [ ] Lees de voorgestelde aanpak squadpage goed door
+- [ ] Richt gezamenlijk het projectboard in
+- [ ] Neem voor elke taak een afzonderlijk issue op
+
+*💡 ProTip: Zorg dat alle kleine taken vastgelegd worden!*
+
+### Huiswerk
+
+1. Doe de [SvelteKit interactive tutorial](https://svelte.dev/tutorial/svelte/welcome-to-svelte)
+2. Lees de [SvelteKit documentatie](https://svelte.dev/docs/kit/introduction), getting started en core concepts
+3. Zet een eerste SvelteKit project op, hints: 
+  - Sveltekit minimal;
+  - geen typescript (gewoon 'no');
+  - nog geen extra's toevoegen aan het project;
+  - bij FDND gebruiken we NPM.
 
 ### Voorgestelde aanpak squadpage
 Semester 3 bereid je voor op de beroepspraktijk. Om die reden werken we serieuzer waarbij we gericht zijn op de werkwijze die je straks in je stagebedrijf of bij FDND-Agency ook gaat hanteren. Hoe meer je de voorgestelde werkwijze omarmt, hoe makkelijker je straks in een bedrijf mee kunt draaien.
