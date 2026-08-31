@@ -45,6 +45,7 @@ Deze leertaak wordt behandeld in sprint 13. Er worden verschillende workshops aa
 - [Conventionele Commits @ conventionalcommits.org](https://www.conventionalcommits.org/nl/v1.0.0/)
 - [SvelteKit on Netlify @ Netlify Docs](https://docs.netlify.com/build/frameworks/framework-setup-guides/sveltekit/) NB: Je hoeft je nog niet druk te maken over split of edge functies.
 - [Website Testing: A Detailed Guide @ BrowserStack](https://www.browserstack.com/guide/how-to-perform-website-qa-testing)
+- [HTML boilerplate @ Manuel](https://www.matuzo.at/blog/2026/html-boilerplate)
 
 ## Definitions of Done
 
