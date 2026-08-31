@@ -19,9 +19,6 @@ Let bij het opstellen van je leervragen op jouw Zone of Proximal Development:
 <img width="599" height="369" alt="image" src="https://github.com/user-attachments/assets/adac1b87-eedc-44c3-8a90-a93bac7513c4" />
 
 
-<img width="599" height="369" alt="image" src="https://github.com/user-attachments/assets/93a2ba5f-1e18-4285-96f7-e84ed145f960" />
-
-
 *💡 Protip: Denk aan de gedragscriteria én aan technische uitdaging.*
 
 #### Opdracht 2 - Teamafspraken - 60min (als team)
