@@ -36,6 +36,9 @@ Maak een team van max 3 mensen, hiermee ga je deze sprint aan de slag voor de sq
 
 *💡 ProTip: Zorg dat alle kleine taken vastgelegd worden!*
 
+#### Opdracht 4 - Bespreek de teamafspraken en projectboard met een docent
+Als je klaar bent, bespreek dan met je team het projectboard en de teamafspraken.
+
 ### Huiswerk
 
 1. Doe de [SvelteKit interactive tutorial](https://svelte.dev/tutorial/svelte/welcome-to-svelte)
