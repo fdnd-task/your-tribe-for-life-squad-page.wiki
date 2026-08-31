@@ -19,6 +19,8 @@ Jullie gaan met een nieuw team samenwerken. Om heldere afspraken te kunnen maken
 
 #### Opdracht 2 - Teamafspraken - 60min (als team)
 
+Maak een team van max 3 mensen, hiermee ga je deze sprint aan de slag voor de squadpage.
+
 - [ ] Lees de [instructies voor de squadpage leertaak](https://github.com/fdnd-task/your-tribe-for-life-squad-page/wiki) en de sprint planning (dit bestand) allemaal zorgvuldig door
 - [ ] Vul met elkaar de uitgebreide versie van het [teamcanvas](https://theteamcanvas.com/) in en zorg dat iedereen op de hoogte is van elkaars *personal goals* (leervragen)
 - [ ] Maak afspraken over samenwerking, neem inspiratie aan de [FDND Code Conventies](https://docs.fdnd.nl/conventies.html).
