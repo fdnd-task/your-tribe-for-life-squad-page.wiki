@@ -48,7 +48,7 @@ Directus heeft een endpoint voor de squads en personen. Hierin kun je per jaar d
 
 👉 Experiment 6: Haal een lijst van alle unieke fav_tag op, en laat zien hoeveel mensen die tag hebben
 
-👉 Experiment 7: Haal een lijst op van iedereen met de role "squad_leader"
+👉 Experiment 7: Haal een lijst op van iedereen met de role "squad leader"
 
 *Voor de hardlopers*
 
