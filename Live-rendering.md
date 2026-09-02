@@ -30,7 +30,7 @@ Directus heeft een endpoint voor de squads en personen. Hierin kun je per jaar d
 
 **🛠️ Opdracht**: 
 
-1. Bekijk de endpoints van Directus, en filter hieruit de 'squads' voor '2526': https://fdnd.directus.app/items/squad, https://fdnd.directus.app/items/person
+1. Bekijk de endpoints van Directus, en filter hieruit de 'squads' voor '2627': https://fdnd.directus.app/items/squad, https://fdnd.directus.app/items/person
 
 2. Nu je de squads hebt kun je de personen ophalen en hun data.
 
