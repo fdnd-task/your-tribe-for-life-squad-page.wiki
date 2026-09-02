@@ -38,21 +38,37 @@ Directus heeft een endpoint voor de squads en personen. Hierin kun je per jaar d
 
 👉 Experiment 1: Een lijst van mensen gesorteerd op name, asc
 
+🔑 `https://fdnd.directus.app/items/person?fields=name&filter[squads][squad_id][cohort][_eq]=2627`
+
 👉 Experiment 2: Een lijst van mensen die beginnen met de letter D
+
+🔑 `https://fdnd.directus.app/items/person?fields=name&filter[squads][squad_id][cohort][_eq]=2627&filter[name][_starts_with]=D`
 
 👉 Experiment 3: Een lijst met mensen die niet beginnen met de letter K
 
+🔑 `https://fdnd.directus.app/items/person?fields=name&filter[squads][squad_id][cohort][_eq]=2627&filter[name][_nstarts_with]=K`
+
 👉 Experiment 4: Een lijst van mensen die geboren zijn voor 2000
+
+🔑 `https://fdnd.directus.app/items/person?fields=name,birthdate&filter[squads][squad_id][cohort][_eq]=2627&filter[year(birthdate)][_lt]=2000`
 
 👉 Experiment 5: Een lijst van mensen die geboren zijn tussen 2000 - 2008
 
+🔑 `https://fdnd.directus.app/items/person?fields=name,birthdate&filter[squads][squad_id][cohort][_eq]=2627&filter[year(birthdate)][_between]=2000,2008`
+
 👉 Experiment 6: Haal een lijst van alle unieke fav_tag op, en laat zien hoeveel mensen die tag hebben
 
+🔑 `https://fdnd.directus.app/items/person/?filter[fav_tag][_neq]=null&sort=fav_tag&groupBy=fav_tag&aggregate[count]=fav_tag`
+
 👉 Experiment 7: Haal een lijst op van iedereen met de role "squad leader"
+
+🔑 `https://fdnd.directus.app/items/person?fields=name,role.role_id.*&filter[role][role_id][name][_eq]=squad%20leader`
 
 *Voor de hardlopers*
 
 💪 Experiment 8: Laat zien hoeveel mensen er in elke squad zitten van dit jaar
+
+🔑 `https://fdnd.directus.app/items/squad?filter[cohort][_eq]=2627&fields=name,count(persons)`
 
 _💡 ProTip: Lees nog eens de [instructies](https://github.com/fdnd-task/server-side-rendering-server-side-website/blob/main/docs/data-filtering-en-template-filters.md) van jaar 1 door als je bent vergeten hoe filteren werkt._
 
