@@ -4,8 +4,6 @@
 
 Geef en ontvang feedback op de code en het design van je squadpage. We doen dat deze keer aan de hand van het artikel: [Design Critique: Framework @ UX-Planet](https://uxplanet.org/design-critique-framework-bab9692ac996)
 
-NB: Je doet deze review zelfstandig omdat we ’s middags een mini-expo én week 1 kennismakingsborrel houden.
-
 ### Doel van de opdracht
 
 Het is bijna onmogelijk een ontwerp te verbeteren zonder feedback van anderen. Het is dan ook geen verrassing dat het uitvoeren van een designreview een van de meest waardevolle en veelvoorkomende oefeningen is die teams toepassen bij het ontwikkelen van een website.
