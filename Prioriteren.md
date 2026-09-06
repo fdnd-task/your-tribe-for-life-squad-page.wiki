@@ -26,7 +26,7 @@ Dit verdelen we in drie onderwerpen:
 
 Epics zijn een handige manier om werk te organiseren en een hiërarchie te creëren. Het idee is om werk op te splitsen in opleverbare stukken, zodat grote projecten kunnen worden afgerond en opdrachtgevers op regelmatige basis waarde krijgen. Epics helpen teams werk op te splitsen terwijl ze naar een groter doel toewerken.
 
-Epics zijn dus grote stukken werk die kunnen worden opgesplitst in kleinere taken, die vervolgens in sprints kunnen worden voltooid. Dit helpt teams om gefocust te blijven en om regelmatig waarde te leveren aan hun opdrachtgevers.
+Epics zijn dus grote stukken werk die kunnen worden opgesplitst in kleinere user stories (en dan taken), die vervolgens in sprints kunnen worden voltooid. Dit helpt teams om gefocust te blijven en om regelmatig waarde te leveren aan hun opdrachtgevers.
 
 User stories helpen je om de wensen en behoeftes van je gebruiker concreet te maken. Ze bestaan vaak uit een korte zin in de vorm van: Als [type gebruiker] wil ik [actie] zodat [toegevoegde waarde].  
 
@@ -46,7 +46,7 @@ Taken kun je zien als todo’s die ervoor zorgen dat een user story klaar is. Ta
 
 ### Planning Poker
 
-Na het schrijven van de user stories is het tijd om gezamelijk in te schatten hoeveel werk er in elke elke user story gaat zitten. Inschattingen in tijd zijn over het algemeen heel lastig. Hier heeft de Scrum methodiek een oplossing voor namelijk planning poker. 
+Na het schrijven van de user stories is het tijd om gezamelijk in te schatten hoeveel werk er in elke user story gaat zitten. Inschattingen in tijd zijn over het algemeen heel lastig. Hier heeft de Scrum methodiek een oplossing voor namelijk planning poker. 
 
 Planning poker is een tool om gezamelijk het werk op basis van complexiteit in inspanning in te schatten. Je gebruikt hiervoor de Fibonacci reeks. 
 
@@ -55,7 +55,7 @@ Normaal gesproken doe je planning poker sessies op user stories, dus je schat de
 **🛠️ Opdracht 3**:  
 1. Doe de planning poker op alle taken in je projectboard
 
-_💡 ProTip: begin met een story die gemakkelijk consensus bereikt op bijv een 3, ook wel een ijkpunt. Zodat je elke story daarvandaan kan inschatten. Is het meer werk of minder werk dan het ijkpunt._
+_💡 ProTip: begin met een taak die gemakkelijk consensus bereikt op bijv een 3, ook wel een ijkpunt. Zodat je elke story daarvandaan kan inschatten. Is het meer werk of minder werk dan het ijkpunt?_
 
 #### Extra bronnen
 - [Planning poker uitleg @ scrumacademy](https://scrumacademy.nl/blog/planning-poker-met-je-scrum-team/)
