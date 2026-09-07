@@ -42,6 +42,9 @@ Door componenten te gebruiken zorg je ervoor dat je jezelf niet hoeft te herhale
 1. Pas in jullie squadpage componenten toe voor een stukje herbruikbare code. Overleg met medestudenten en verifieer bij een docent welke stukjes code hier geschikt voor zijn.
 2. Ga na of er in de `+layout.svelte` en `+page.svelte` bestanden nog meer inhoud bestaat die in een component geplaatst kan worden.
 
+💪 Voor de hardlopers
+Je kunt ook eens kijken naar [`{#snippet ...}`](https://svelte.dev/docs/svelte/snippet). Dit zijn kleine stukjes code om herhaling te voorkomen. Ze kunnen zelfs in combinatie met components gebruikt worden.
+
 ##### Extra bronnen
 Werk eventueel eerst de [Sveltekit tutorial over componenten @ svelte.dev](https://svelte.dev/tutorial/svelte/your-first-component) door voor je bovenstaande opdrachten uitvoert.
 
@@ -50,4 +53,3 @@ Werk eventueel eerst de [Sveltekit tutorial over componenten @ svelte.dev](https
 Zet de antwoorden in je learning journal.
 1. Wat zijn sveltekit layouts en hoe kan je die toepassen in een web project?
 2. Wat zijn componenten en hoe kan je die toepassen in een web project?
-3. Kies een van de principes: file-based routing,  load functions, runes (reactivity hack) of forms en actions. Leg uit hoe je het gekozen principe kunt toepassen in een web project.
