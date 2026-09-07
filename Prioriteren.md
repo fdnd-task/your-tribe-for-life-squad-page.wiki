@@ -2,49 +2,60 @@
 
 ## Prioriteren
 
-Over het beschrijven, prioriteren en inschatten van werk voor je project.
-
-### Doel van de opdracht
-
-- Je kunt epics & user stories schrijven vanuit een gebruikersperspectief
-- Je kunt keuzes maken en prioriteren met behulp van MoSCoW
-- Je kunt met planning poker (scrum, Fibonacci-reeks) gezamenlijk tijd inschatten
+Over projectmethodiek en het beschrijven, prioriteren en inschatten van werk voor je project.
 
 ### Werkwijze
+
+Bij elk project rijst dezelfde vraag: **hoe organiseer je het werk zodat iedereen weet wat er moet gebeuren, wanneer het klaar moet zijn, en hoe je samen waarde oplevert?**  
+
+Daar zijn door de jaren heen verschillende projectmethodieken voor ontwikkeld: van klassieke methodes tot moderne methodes.
+
+Vandaag onderzoeken jullie eerst de verschillende methodieken die er bestaan, daarna zoomen we in op beschrijven van het werk en het inschatten daarvan.
+
+1. [Projectmethodieken](#1-Projectmethodieken)
+2. [Epics -> User stories -> Taken](#2-epics--user-stories)
+3. [Planning Poker](#3-planning-poker)
+4. [MoSCoW prioriteren](#4-moscow-prioriteren)
+
+### 1. Projectmethodieken
+
+In de wereld van webdevelopment is **Scrum** één van de meest gebruikte methodieken. Het is populair omdat het teams helpt wendbaar te blijven, snel waarde te leveren aan opdrachtgevers, en continu te verbeteren. Maar welke zijn er eigenlijk nog meer. 
+
+**🛠️ Opdracht 1 (30 min)**  
+
+Doe deze oefening op het whiteboard.
+
+1. Welke verschillende projectmethodieken zijn er voor webprojecten?
+2. Wat is de meest gebruikte? Welke het mist?
+3. Wat denk je dat de 'beste' methodiek is en waarom?
+
+### 2. Epics & User Stories
 
 Vorig jaar hebben jullie al kennisgemaakt met **MoSCoW** om prioriteiten te stellen. Dit jaar breiden we dat uit met het schrijven van **epics**, **user stories** en het inschatten van werk met behulp van **planning poker**.  
 
 In deze workshop ga je zelf onderzoeken wat deze technieken zijn, hoe ze werken en hoe je ze kunt inzetten voor je eigen projecten.  
 
-Dit verdelen we in drie onderwerpen:
-1. Epics & User stories
-2. Planning poker
-3. MoSCoW prioriteren
-4. Werk inplannen
-
-### Epics & User Stories
-
-Epics zijn een handige manier om werk te organiseren en een hiërarchie te creëren. Het idee is om werk op te splitsen in opleverbare stukken, zodat grote projecten kunnen worden afgerond en opdrachtgevers op regelmatige basis waarde krijgen. Epics helpen teams werk op te splitsen terwijl ze naar een groter doel toewerken.
+**Epics** zijn een handige manier om werk te organiseren en een hiërarchie te creëren. Het idee is om werk op te splitsen in opleverbare stukken, zodat grote projecten kunnen worden afgerond en opdrachtgevers op regelmatige basis waarde krijgen. Epics helpen teams werk op te splitsen terwijl ze naar een groter doel toewerken.
 
 Epics zijn dus grote stukken werk die kunnen worden opgesplitst in kleinere user stories (en dan taken), die vervolgens in sprints kunnen worden voltooid. Dit helpt teams om gefocust te blijven en om regelmatig waarde te leveren aan hun opdrachtgevers.
 
-User stories helpen je om de wensen en behoeftes van je gebruiker concreet te maken. Ze bestaan vaak uit een korte zin in de vorm van: Als [type gebruiker] wil ik [actie] zodat [toegevoegde waarde].  
+**User stories** helpen je om de wensen en behoeftes van je gebruiker concreet te maken. Ze bestaan vaak uit een korte zin in de vorm van: Als [type gebruiker] wil ik [actie] zodat [toegevoegde waarde].  
 
-Taken kun je zien als todo’s die ervoor zorgen dat een user story klaar is. Taken voegen op zichzelf geen waarde toe. Zijn alle taken van een user story gedaan dan heb je waarde toegevoegd voor je opdrachtgever/project. 
+**Taken** kun je zien als todo’s die ervoor zorgen dat een user story klaar is. Taken voegen op zichzelf geen waarde toe. Zijn alle taken van een user story gedaan dan heb je waarde toegevoegd voor je opdrachtgever/project. 
 
-**🛠️ Opdracht 1 - 15 minuten**:
+**🛠️ Opdracht 2 - 15 minuten**:
 1. Zoek met je team online naar voorbeelden van epics, schrijf er 1 op het bord
 2. Zoek met je team online naar voorbeelden van user stories, schrijf er 2 op het bord
 3. Bepaal welk type gebruiker jullie site gaat gebruiken
 
-**🛠️ Opdracht 2 - 30 minuten**:
+**🛠️ Opdracht 3 - 30 minuten**:
 1. Maak in retrospect (dit betekent achteraf) een ‘epic’ en user stories voor jullie squadpage
 
 <!-- #### Extra bronnen
 - [User stories @ Agile scrum group)](https://agilescrumgroup.nl/wat-is-een-user-story/)
 - [User stories @ Atlassian](https://www.atlassian.com/nl/agile/project-management/user-stories) -->
 
-### Planning Poker
+### 3. Planning Poker
 
 Na het schrijven van de user stories is het tijd om gezamelijk in te schatten hoeveel werk er in elke user story gaat zitten. Inschattingen in tijd zijn over het algemeen heel lastig. Hier heeft de Scrum methodiek een oplossing voor namelijk planning poker. 
 
@@ -61,7 +72,7 @@ _💡 ProTip: begin met een taak die gemakkelijk consensus bereikt op bijv een 3
 - [Planning poker uitleg @ scrumacademy](https://scrumacademy.nl/blog/planning-poker-met-je-scrum-team/)
 - [Online planning poker tool)](https://planningpokeronline.com/)  
 
-### MoSCoW Prioriteren
+### 4. MoSCoW Prioriteren
 
 Met MoSCoW bepaal je welke user stories of taken belangrijker zijn dan andere:  
 
