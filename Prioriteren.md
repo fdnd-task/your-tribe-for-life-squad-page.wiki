@@ -99,6 +99,7 @@ Een goede planning kan zorgen voor rust en zekerheid dat je een deadline kan hal
 4. Is jouw planning overzichtelijk voor jou. Welke vorm werkt het beste voor jou?
 
 #### Extra bronnen
+- [Projectmethodieken @ Asana](https://asana.com/nl/resources/project-management-methodologies)
 - [Pomodoro techniek](https://www.todoist.com/nl/productivity-methods/pomodoro-technique)
 - [Getting things done](https://gettingthingsdone.com/)
 - [Time tracker](https://toggl.com/)
