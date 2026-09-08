@@ -4,7 +4,7 @@
 Over het implementeren van de pleasurable laag in SvelteKit
 
 ### Doel van de opdracht
-- Begrijpen wat een *motion language* is en hoe je die kan ontwerpen
+- Begrijpen wat een *motion language* is en hoe je die in een team kan ontwerpen
 - Zelf inspiratiebronnen onderzoeken en verzamelen 
 - Technieken leren om animaties in de praktijk te implementeren (CSS keyframes, staggers, scroll-animaties, view transitions)
 
