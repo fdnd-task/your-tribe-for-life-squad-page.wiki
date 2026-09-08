@@ -3,6 +3,21 @@
 ## Creative Coding
 In deze workshop duiken we in de wereld van motion design voor het web, animatie als taal! 
 
+### Opdracht 1: Experimenteren
+
+divergeer in een codepen
+
+Inspiratie verzamelen
+maak ieder een eigen codepen
+
+
+
+### Opdracht 2: Toepassen in de squadpage
+
+Implementeer de beste ideeën in de squadpage
+
+https://github.com/fdnd-task/pleasurable-ui/blob/main/docs/pleasurable-is-in-the-details.md
+
 <!--
 Je leert hoe je met behulp van shapes, direction, easing en timing een eigen 'cohesive motion language' kan opbouwen.
 
