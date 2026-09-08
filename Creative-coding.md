@@ -44,11 +44,11 @@ Bespreek met elkaar welke van de experimenten het beste kunnen werken voor julli
 
 Overleg over hoe jullie als team een consitente motion language kunnen uitdragen. Documenteer de afspraken in jullie motion conventies.
 
-Ieder team lid werkt één van de animaties in de pleasurable laag uit met een CSS Scroll Driven Animation en/of de View Transition API.
-
-<img width="1027" height="839" alt="image" src="https://github.com/user-attachments/assets/54e503b2-0bf7-4e8c-bd28-eb723d679899" />
+Ieder team lid werkt één van de animaties in de pleasurable laag uit met een CSS Scroll Driven Animation en/of de View Transition API.`
 
 Lees nog eens de workshops [Pleasurable is in the details](https://github.com/fdnd-task/pleasurable-ui/blob/main/docs/pleasurable-is-in-the-details.md) uit sprint door uit [Sprint 11: Pleasurable UI](https://github.com/fdnd-task/pleasurable-ui)
+
+<img width="1027" height="839" alt="image" src="https://github.com/user-attachments/assets/54e503b2-0bf7-4e8c-bd28-eb723d679899" />
 
 Vergeet niet; de pleasurable laag is de laatste laag die je toevoegt aan de web site. Zorg dat de voorgaande lagen eerst helemaal goed werken. Progressive Enhancement FTW!
 
