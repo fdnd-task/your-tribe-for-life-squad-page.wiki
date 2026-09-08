@@ -9,7 +9,7 @@ Zoek met je team online (bijvoorbeeld op Awwwards, Pinterest, Tympanus of Muzli)
 
 Ieder kiest een voorbeeld en probeert deze, in grote lijnen, met een CSS Scroll Driven Animation een/of met een View Transition na te bouwen in een codepen.
 
-Elke team presenteert de uitwerkingen in codepen aan de squad.
+Elke team presenteert de codepen's aan de squad.
 
 #### Bronnen
 **Algemeen**
