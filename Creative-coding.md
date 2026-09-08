@@ -10,7 +10,7 @@ Over het implementeren van de pleasurable laag in SvelteKit
 
 ### 🛠️ Opdracht 1: Experimenteren
 
-Zoek met je team online (bijvoorbeeld op Awwwards, Pinterest, Tympanus of Muzli) naar voorbeelden van Scroll animaties en Page transitions voor overzichtspagina’s. Zoek van elk ‘type’ animatie tenminste drie voorbeelden.
+Zoek met je team online (bijvoorbeeld op Awwwards, Pinterest, Tympanus of Muzli) naar voorbeelden van Scroll animaties en Page transitions voor overzichtspagina’s. Zoek van elk ‘type’ animatie tenminste drie voorbeelden. Documenteer de voorbeelden in de wiki.
 
 Ieder kiest een voorbeeld en probeert deze, in grote lijnen, met een CSS Scroll Driven Animation een/of met een View Transition na te bouwen in een codepen.
 
@@ -38,14 +38,16 @@ Elke team presenteert de codepen's aan de squad.
 
 ### 🛠️ Opdracht 2: Pleasurable laag toepassen in de squadpage
 
-Bespreek met elkaar welke van de experimenten het beste kunnen werken voor jullie squadpage en implementeer deze pleasurable laag in het overzicht en/of de detailpagina's van jullie squadpage website. 
+Bespreek met elkaar welke van de experimenten het beste kunnen werken voor jullie squadpage en implementeer deze pleasurable laag in het overzicht en/of de detailpagina's van jullie squadpage website.
+
+Overleg over hoe jullie als team een consitente motion language kunnen uitdragen. Documenteer de afspraken in jullie motion conventies.
 
 Ieder team lid werkt één van de animaties in de pleasurable laag uit met een CSS Scroll Driven Animation en/of de View Transition API.
 
 <img width="1027" height="839" alt="image" src="https://github.com/user-attachments/assets/54e503b2-0bf7-4e8c-bd28-eb723d679899" />
 Lees nog eens de workshops [Pleasurable is in the details](https://github.com/fdnd-task/pleasurable-ui/blob/main/docs/pleasurable-is-in-the-details.md) uit sprint door uit [Sprint 11: Pleasurable UI](https://github.com/fdnd-task/pleasurable-ui)
 
-Vergeet niet; de pleasurable laag is de laatste laag die je toevoegt aan de web site. Zorg dat de voorgaande lagen eerst helemaal goed werken!
+Vergeet niet; de pleasurable laag is de laatste laag die je toevoegt aan de web site. Zorg dat de voorgaande lagen eerst helemaal goed werken. Progressive Enhancement FTW!
 
 #### Bronnen
 - [View Transitions in SvelteKit](https://www.youtube.com/watch?v=qcgGJ0J3yOA)
