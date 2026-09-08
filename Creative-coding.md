@@ -35,6 +35,9 @@ Elke team presenteert de codepen's aan de squad.
 
 Bespreek met elkaar welke van de experimenten het beste kunnen werken voor jullie squadpage en implementeer deze pleasurable laag in het overzicht en/of de detailpagina's van jullie squadpage website.
 
+<img width="1027" height="839" alt="image" src="https://github.com/user-attachments/assets/54e503b2-0bf7-4e8c-bd28-eb723d679899" />
+Lees nog eens de workshops [Pleasurable is in the details](https://github.com/fdnd-task/pleasurable-ui/blob/main/docs/pleasurable-is-in-the-details.md) uit sprint door uit [Sprint 11: Pleasurable UI](https://github.com/fdnd-task/pleasurable-ui)
+
 #### Bronnen
 - [View Transitions in SvelteKit](https://www.youtube.com/watch?v=qcgGJ0J3yOA)
 
