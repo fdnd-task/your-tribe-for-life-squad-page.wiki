@@ -1,9 +1,12 @@
 # Your Tribe for Life
 
 ## Creative Coding
-In deze workshop duiken we in de wereld van motion design voor het web, animatie als taal! 
+Over het implementeren van de pleasurable laag in SvelteKit
 
-### Opdracht 1: Experimenteren
+### Doel van de opdracht
+- Je kan een pleasurable laag toevoegen in SvelteKit
+
+### 🛠️ Opdracht 1: Experimenteren
 
 Zoek met je team online (bijvoorbeeld op Awwwards, Pinterest, Tympanus of Muzli) naar voorbeelden van Scroll animaties en Page transitions voor overzichtspagina’s. Zoek van elk ‘type’ animatie tenminste drie voorbeelden.
 
@@ -31,7 +34,7 @@ Elke team presenteert de codepen's aan de squad.
 - [Scroll driven animations in de praktijk (Cyd's blog 😅)](https://cydstumpel.nl/css-scroll-driven-animations-for-creative-developers/)
 - [Fallbacks voor scroll-animaties (Cyd's blog 😅)](https://cydstumpel.nl/two-approaches-to-fallback-css-scroll-driven-animations/)
 
-### Opdracht 2: Pleasurable laag toepassen in de squadpage
+### 🛠️ Opdracht 2: Pleasurable laag toepassen in de squadpage
 
 Bespreek met elkaar welke van de experimenten het beste kunnen werken voor jullie squadpage en implementeer deze pleasurable laag in het overzicht en/of de detailpagina's van jullie squadpage website. Ieder team lid werkt één van de animaties in de pleasurable laag uit met een CSS Scroll Driven Animation en/of de View Transition API.
 
