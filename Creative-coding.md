@@ -10,9 +10,9 @@ Over het implementeren van de pleasurable laag in SvelteKit
 
 ### 🛠️ Opdracht 1: Experimenteren
 
-Zoek met je team online (bijvoorbeeld op [Awwwards](https://www.awwwards.com/), [Pinterest](https://nl.pinterest.com/ideas/motion-guidelines/933099564483/), [Tympanus](https://tympanus.net/codrops/) of [Muzli](https://muz.li/)naar voorbeelden van Scroll animaties en Page transitions voor overzichtspagina’s. 
+Zoek met je team online (bijvoorbeeld op [Awwwards](https://www.awwwards.com/), [Pinterest](https://nl.pinterest.com/ideas/motion-guidelines/933099564483/), [Tympanus](https://tympanus.net/codrops/) of [Muzli](https://muz.li/) naar voorbeelden van Scroll animaties en Page transitions voor overzichtspagina’s. 
 
-Zoek van elk ‘type’ animatie tenminste drie voorbeelden en documenteer de voorbeelden in de wiki.
+Zoek van elk ‘type’ animatie tenminste drie voorbeelden en documenteer de voorbeelden in de wiki van de leertaak.
 
 Ieder kiest een voorbeeld en probeert deze, in grote lijnen, met een CSS Scroll Driven Animation een/of met een View Transition na te bouwen in een codepen.
 
