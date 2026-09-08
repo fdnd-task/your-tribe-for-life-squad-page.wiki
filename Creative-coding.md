@@ -4,7 +4,7 @@
 Over het implementeren van de pleasurable laag in SvelteKit
 
 ### Doel van de opdracht
-- Begrijpen wat een *motion language* is en hoe je die in een team kan ontwerpen
+- Begrijpen wat de basis van een _motion language_ is en hoe je die, met je team, kan ontwerpen
 - Zelf inspiratiebronnen onderzoeken en verzamelen 
 - Technieken leren om animaties in de praktijk te implementeren (CSS keyframes, staggers, scroll-animaties, view transitions)
 
@@ -14,7 +14,7 @@ Zoek met je team online (bijvoorbeeld op [Awwwards](https://www.awwwards.com/), 
 
 Zoek van elk ‘type’ animatie tenminste drie voorbeelden en documenteer de voorbeelden in de wiki van de leertaak.
 
-Ieder kiest een voorbeeld en probeert deze, in grote lijnen, met een CSS Scroll Driven Animation een/of met een View Transition na te bouwen in een codepen.
+Ieder kiest een voorbeeld en probeert deze, in grote lijnen, met een CSS Scroll Driven Animation en/of met een View Transition na te bouwen in een codepen.
 
 Elke team presenteert de codepen's aan de squad.
 
@@ -42,15 +42,15 @@ Elke team presenteert de codepen's aan de squad.
 
 Bespreek met elkaar welke van de experimenten het beste kunnen werken voor jullie squadpage en implementeer deze pleasurable laag in het overzicht en/of de detailpagina's van jullie squadpage website.
 
-Overleg over hoe jullie als team een consitente motion language kunnen uitdragen. Documenteer de afspraken in jullie motion conventies.
+Overleg over hoe jullie als team een _motion language_ kunnen uitdragen. Documenteer de afspraken in jullie motion conventies.
 
-Ieder team lid werkt één van de animaties in de pleasurable laag uit met een CSS Scroll Driven Animation en/of de View Transition API.`
+Ieder team lid werkt één van de animaties in de pleasurable laag uit met een CSS Scroll Driven Animation en/of de View Transition API.
 
 Lees nog eens de workshops [Pleasurable is in the details](https://github.com/fdnd-task/pleasurable-ui/blob/main/docs/pleasurable-is-in-the-details.md) uit sprint door uit [Sprint 11: Pleasurable UI](https://github.com/fdnd-task/pleasurable-ui)
 
-<img width="1027" height="839" alt="image" src="https://github.com/user-attachments/assets/54e503b2-0bf7-4e8c-bd28-eb723d679899" />
+De pleasurable laag is de laatste laag die je toevoegt aan de web site. Zorg dat de voorgaande lagen eerst helemaal goed werken. Progressive Enhancement FTW!
 
-Vergeet niet; de pleasurable laag is de laatste laag die je toevoegt aan de web site. Zorg dat de voorgaande lagen eerst helemaal goed werken. Progressive Enhancement FTW!
+<img width="1027" height="839" alt="image" src="https://github.com/user-attachments/assets/54e503b2-0bf7-4e8c-bd28-eb723d679899" />
 
 #### Bronnen
 - [View Transitions in SvelteKit](https://www.youtube.com/watch?v=qcgGJ0J3yOA)
