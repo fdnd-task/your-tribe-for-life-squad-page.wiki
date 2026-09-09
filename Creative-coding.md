@@ -19,7 +19,7 @@ Ieder kiest een voorbeeld en probeert deze, in grote lijnen, met een CSS Scroll 
 Elke team presenteert de codepen's aan de squad.
 
 #### Bronnen
-** Motion language **
+**Motion language**
 - [Motion UI Principles for UX/Navigation Hierarchy](https://motion.zajno.com/)
 
 **Animation basics**
