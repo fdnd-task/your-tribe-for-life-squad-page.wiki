@@ -41,6 +41,8 @@ Elke team presenteert de codepen's aan de squad.
 - [Scroll driven animations in de praktijk (Cyd's blog 😅)](https://cydstumpel.nl/css-scroll-driven-animations-for-creative-developers/)
 - [Fallbacks voor scroll-animaties (Cyd's blog 😅)](https://cydstumpel.nl/two-approaches-to-fallback-css-scroll-driven-animations/)
 
+[FDND Dashboard code](https://github.com/fdnd/dashboard.fdnd.nl)
+
 ### 🛠️ Opdracht 2: Pleasurable laag toepassen in de squadpage en/of in je visitekaartje
 
 Bespreek met elkaar welke van de experimenten het beste kunnen werken voor jullie squadpage en implementeer deze pleasurable laag in het overzicht en/of de detailpagina's van jullie squadpage website.
