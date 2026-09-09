@@ -58,6 +58,7 @@ De pleasurable laag is de laatste laag die je toevoegt aan de web site. Zorg dat
 #### Bronnen
 - [View Transitions in SvelteKit](https://www.youtube.com/watch?v=qcgGJ0J3yOA)
 - [What's new in web UI](https://developer.chrome.com/blog/new-in-web-ui-io26)
+- [View Transitions are more powerful than you think](https://www.youtube.com/watch?v=jnYjIDKyKHw)
 
 
 
