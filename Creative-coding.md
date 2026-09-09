@@ -60,6 +60,14 @@ De pleasurable laag is de laatste laag die je toevoegt aan de web site. Zorg dat
 - [What's new in web UI](https://developer.chrome.com/blog/new-in-web-ui-io26)
 - [View Transitions are more powerful than you think](https://www.youtube.com/watch?v=jnYjIDKyKHw)
 
-
-
+#### Extra inspiratie van Krijn:
+- [Dialog animeren](https://pqina.nl/blog/animating-the-dialog-element-using-view-transitions/)
+- [Grid information 1](https://css-tip.com/grid-information/)
+- [Grid information 2](https://css-tip.com/grid-information-2/)
+- [Animating CSS Grid Layouts with CSS Anchor Positioning
+](https://www.bram.us/2026/09/07/animating-css-grid-layouts-with-css-anchor-positioning/)
+- [Paralax scrolling animation (en meer)](https://www.smashingmagazine.com/2023/07/shines-perspective-rotations-css-3d-effects-images/#css-3d-parallax)
+- [Wobbling animation](https://css-tip.com/wobbling-animation/)
+- [A Sliding "Liquid Oozing" Reveal Effect](https://css-tip.com/sliding-liquid/)
+- [Blob shape with hover effect](https://css-tip.com/blob-hover/)
 
