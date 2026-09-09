@@ -19,7 +19,10 @@ Ieder kiest een voorbeeld en probeert deze, in grote lijnen, met een CSS Scroll 
 Elke team presenteert de codepen's aan de squad.
 
 #### Bronnen
-**Algemeen**
+** Motion language **
+- [Motion UI Principles for UX/Navigation Hierarchy](https://motion.zajno.com/)
+
+**Animation basics**
 - [Refresher: CSS keyframes (MDN)](https://developer.mozilla.org/en-US/docs/Web/CSS/@keyframes)
 - [Easings](https://easings.net/)
 
