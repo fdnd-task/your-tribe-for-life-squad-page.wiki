@@ -20,7 +20,7 @@ Elke team presenteert de codepen's aan de squad.
 
 #### Bronnen
 **Motion language**
-- [Motion UI Principles for UX/Navigation Hierarchy](https://motion.zajno.com/)
+- [Motion UI Principles for UX](https://motion.zajno.com/)
 
 **Animation basics**
 - [Refresher: CSS keyframes (MDN)](https://developer.mozilla.org/en-US/docs/Web/CSS/@keyframes)
