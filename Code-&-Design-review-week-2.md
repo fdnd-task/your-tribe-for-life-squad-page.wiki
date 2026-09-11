@@ -2,16 +2,49 @@
 
 ## Code/Design review - Week 2
 
-Geef en ontvang feedback op de code en het design van de squadpage en het visitekaartje.
+Geef en ontvang feedback op de code en het design van de squadpage en het visitekaartje. Daarnaast gaan we met de docenten naar de projectboards kijken van de teams. Ondertussen vinden er kennismakingsgesprekken plaats met Dorien, op het whiteboard staan de groepen.
 
 Deze week heb je met je team verder gewerkt aan de squadpage en individueel aan je visitekaartje. Vandaag voer je in duo’s een code & design review uit op de squadpage van een ander team én het visitekaartje van je peer.
 
+## Docenten reviewen Projectboards
 
-### Werkwijze
+De docenten gaan naar jullie projectboard kijk. Afgelopen week hebben jullie gewerkt aan Epics, User stories en taken. Deze zijn gepokerpland en geprioriteerd d.m.v. MoSCoW methode. Dit is ook een moment om feedback te vragen aan docenten.
+
+**1. CoffeeTime**:
+Jasin, Isaac en Tin
+
+**2. Frank**:
+Tom, Kayleigh en Sieuwke
+
+**3. Semsettin**:
+Semih, Emre en Seb
+
+**4. Bogomolova**:
+Maarten, Rowan & Tjeerd
+
+**5. The blowdryers**:
+ Gijs, Thomas en Roxy
+
+**6. JJL**:
+Jadon, Julian, Lynn
+
+**7. Adeptus Technicus**:
+Luka, Mete, Kate, Angel
+
+**8. The girls**:
+Heba, Ahlam, Chama, Cassidy
+
+**9. Chamaliyat**:
+Oumaima, Nadira en Khitam, Akiko
+
+**10. Team**:
+Mohamed, Yassine, Mathijs
+
+
+## Werkwijze Code/Design review
 Je werkt in een duo:
 1. Squadpage: samen reviewen.
 2. Visitekaartje: individueel reviewen (elkaar feedback geven).
-
 
 ### Squadpage Code/Design review
 1. **Kies een squadpage**  
@@ -37,7 +70,7 @@ Je werkt in een duo:
    - **PE – Progressive Enhanced**: zijn de componenten PE opgebouwd, zodat de site in verschillende contexten te gebruiken is?  
 
 5. **Design review**  
-   - Reflecteer op de animaties (na de workshop Creative Coding).  
+   - Reflecteer op de motion language (na de workshop Creative Coding).  
    - Beantwoord de volgende vragen en schiet een issue in met je feedback:  
      - Sluiten de animaties op elkaar aan?  
      - Voelt het geheel als een consistente *motion language*?  
