@@ -32,7 +32,7 @@ Lees eventueel eerst de [uitleg over layouts @ svelte.dev](https://svelte.dev/do
 
 #### Werken met componenten
 
-Door componenten te gebruiken zorg je ervoor dat je jezelf niet hoeft te herhalen (DRY!) en dat stukjes code herbruikbaar worden binnen én buiten je project. Naast herbruikbaarheid zorgt het werken met componenten ook voor onderhoudbaarheid: Je kunt binnen een team gemakkelijker taken opsplitsen als je in componenten werkt. Er zijn ook nadelen: het nadenken over een grote(re) componentbibliotheek is best abstract; daar besteden we dan ook een hele sprint aan (S16: Don’t repeat yourself). Vandaag maken we een klein begin met het werken in componenten.
+Door componenten te gebruiken zorg je ervoor dat je jezelf niet hoeft te herhalen (DRY!) en dat stukjes code herbruikbaar worden binnen én buiten je project. Naast herbruikbaarheid zorgt het werken met componenten ook voor onderhoudbaarheid: Je kunt binnen een team gemakkelijker taken opsplitsen als je in componenten werkt. Er zijn ook nadelen: het nadenken over een grote(re) componentbibliotheek is best abstract; daar besteden we dan ook een hele sprint aan (S15: Don’t repeat yourself). Vandaag maken we een klein begin met het werken in componenten.
 
 ##### 🛠️ Opdracht 1 (individueel) - 30 minuten
 1. Pas in jouw visitekaartje componenten toe voor een stukje herbruikbare code. Overleg met medestudenten en verifieer bij een docent welke stukjes code hier geschikt voor zijn.
