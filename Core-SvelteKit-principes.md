@@ -8,8 +8,8 @@ Over Sveltekit principes en het hergebruiken van herhaalde stukken code in layou
 
 - Je snapt file-based routing en kunt dit toepassen in het project
 - Je kunt werken met `+layout.svelte`
-- Je kunt gegevens inladen met de Directus SDK in load functions
 - Je kunt werken de `lib` en deelt code op in componenten (en utilities?)
+- Je kunt gegevens inladen met de Directus SDK
 
 ### Werkwijze
 
