@@ -38,7 +38,7 @@ Directus heeft een endpoint voor de squads en personen. Hierin kun je per jaar d
 
 👉 Experiment 1: Een lijst van mensen gesorteerd op name, asc
 
-🔑 `https://fdnd.directus.app/items/person?fields=name&filter[squads][squad_id][cohort][_eq]=2627`
+🔑 `https://fdnd.directus.app/items/person?fields=name&filter[squads][squad_id][cohort][_eq]=2627&sort=name`
 
 👉 Experiment 2: Een lijst van mensen die beginnen met de letter D
 
