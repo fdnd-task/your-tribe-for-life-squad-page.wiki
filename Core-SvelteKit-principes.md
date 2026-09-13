@@ -48,8 +48,21 @@ Je kunt ook eens kijken naar [`{#snippet ...}`](https://svelte.dev/docs/svelte/s
 ##### Extra bronnen
 Werk eventueel eerst de [Sveltekit tutorial over componenten @ svelte.dev](https://svelte.dev/tutorial/svelte/your-first-component) door voor je bovenstaande opdrachten uitvoert.
 
+### Directus SDK
+
+We hebben in de live rendering workshop gewerkt met het ophalen van data van Directus in SvelteKit. Dit hebben we toen gedaan met een `fetch`, zoals je eigenlijk gewend was van vorig jaar. Directus heeft ook een SDK (software development kit) om data op te halen in SvelteKit. Dit is een package die een aantal handige tools toevoegt en het ophalen van data gemakkelijker maakt, leesbaarheid(!). 
+
+#### Opdracht 3 - individueel
+
+Maak voor deze opdracht even een nieuw SvelteKit project aan (noem het bijv. myapp-sdk), de stappen om een nieuw SvelteKit project te starten kun je vinden in de SvelteKit documentatie.
+
+1. Vind en lees de documentatie over de Directus SDK voor SvelteKit. 
+2. Volg de stappen en ga data ophalen van de personen database van `https://fdnd.directus.app`. 
+3. Gebruik een filter om alleen de personen op te halen van dit jaar, eigenlijk dus de fetch die je ook in je overzicht van je squad page hebt: `https://fdnd.directus.app/items/person?fields=*&filter[squads][squad_id][cohort][_eq]=2627&sort=name`
+
 ### ✒️ Leervragen
 
 Zet de antwoorden in je learning journal.
 1. Wat zijn sveltekit layouts en hoe kan je die toepassen in een web project?
 2. Wat zijn componenten en hoe kan je die toepassen in een web project?
+3. Hoe werkt de Directus SKD anders dan een fetch?
