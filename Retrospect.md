@@ -41,33 +41,25 @@ We gaan samen de bewijslast in portflow mappen op de indicatoren.
 
 Elk team krijgt een link om uit te pluizen en te presenteren. Je leest met elkaar het artikel en probeert wat voorbeelden uit, indien dat mogelijk is. 
 
-Kom met je team bij Dorien langs voor een artikel.
-
 Voorbereiding (60 minuten):
 - Lees met elkaar het artikel goed door
-- Probeer de code uit, als dat mogelijk is
-- Bereid een voorbeeld voor, voor de presentatie
-- Bereid de presentatie voor, hoe kun je in een korte tijd je tribe op de hoogte brengen van wat je hebt geleerd
-
-Presentatie (5 minuten):
-- Deel de informatie met je Tribe
-- Laat een voorbeeld zien van wat je hebt uitgeprobeerd
+- Probeer de code uit, als dat mogelijk is in codepens
+- Bereid een voorbeeld voor, voor de post op het random kanaal
+- Post op het random kanaal je samenvatting en het voorbeeld dat je hebt gemaakt, benoem in de post ook even de namen die hieraan hebben meegewerkt.
 
 #### Bronnen
 
-- https://polypane.app/blog/css-only-floating-focus-with-anchor-positioning/
-- https://2025.stateofcss.com/en-US
-- https://developer.chrome.com/blog/command-and-commandfor
-- https://www.joshwcomeau.com/animation/color-shifting/
-- https://css-tricks.com/what-you-need-to-know-about-css-color-interpolation/
-- https://webkit.org/blog/17285/rolling-the-dice-with-css-random/
-- https://css-tricks.com/should-the-css-light-dark-function-support-more-than-light-and-dark-values/
-- https://css-tricks.com/bringing-back-parallax-with-scroll-driven-css-animations/
-- https://jakub.kr/components/oklch-colors
-- https://piccalil.li/blog/the-interpolate-size-property-is-a-great-example-of-progressive-enhancement/
-- https://css-tricks.com/css-cascade-layers/
-- https://adamsilver.io/blog/your-vs-my-in-user-interfaces/
-- https://addyo.substack.com/p/how-modern-browsers-work
+- https://www.bram.us/2026/08/20/the-future-of-css-target-multiple-classes-with-the-class-prefix-selector/
+- https://www.matuzo.at/blog/2026/html-boilerplate
+- https://ishadeed.com/article/flex-wrap-balance/
+- https://www.bram.us/2026/07/30/styling-the-navigation-declarative-route-and-navigation-matching-in-css/
+- https://blog.master.dev/new-things-you-should-know-about-html-here-in-mid-2026/
+- https://www.craigabbott.co.uk/blog/2026/using-maths-to-balance-your-heading-styles
+- https://lea.verou.me/blog/2026/dark-mode-toggles-2/
+- https://ishadeed.com/article/flex-wrap-balance/
+- https://css-tricks.com/css-gap-decorations-now-available/
+- https://blog.master.dev/something-nobody-told-you-about-the-image-element-it-can-overflow/
+- https://ishadeed.com/article/lh-unit/
 
 
 ### 💪 Extra uitdagingen
