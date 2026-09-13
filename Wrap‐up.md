@@ -3,7 +3,7 @@
 ## Wrap-up
 <!-- Leuke intro -->
 
-Deze laatste paar dagen draait het om afronden, opleveren en reflecteren. Jullie laten zien wat jullie hebben gebouwd én hoe jullie hebben samengewerkt. Door de juiste conventies te volgen, een goede kampvuursessie te houden en de retrospect voor te bereiden, tillen we het werk naar een hoger niveau.
+Deze laatste paar dagen draait het om afronden, opleveren en reflecteren. Jullie laten zien wat jullie hebben gebouwd én hoe jullie hebben samengewerkt. Door de juiste conventies te volgen en de retrospect voor te bereiden, tillen we het werk naar een hoger niveau.
 
 ### Doel van de opdracht
 <!-- Wat hebben ze geleerd op het einde van deze workshop. -->
@@ -79,7 +79,7 @@ Vanaf sprint 14 gaan jullie de code conventies & Git flow van FDND agency aanhou
 
 Dit gaat ervoor zorgen dat elk project dezelfde conventies aanhoudt en het makkelijk wordt voor nieuwe projectleden om in te stromen. 
 
-Mis je iets in de conventies, maak dan een comment op docs dan kunnen we het samen verbeteren.
+Mis je iets in de conventies, maak dan een discussie op docs, dan kunnen we het samen verbeteren.
 
 **🛠️ Opdracht**: 
 1. Lees de conventies van FDND Agency door op [docs](https://docs.fdnd.nl/)
@@ -94,13 +94,10 @@ Mis je iets in de conventies, maak dan een comment op docs dan kunnen we het sam
 - [Refactor & code conventies @ sprint 6](https://github.com/fdnd-task/the-startup-responsive-interactive-website/blob/main/docs/refactoring-code-conventions.md)
 - [Importance of code conventions @ medium](https://medium.com/@ella_choi/setting-up-development-conventions-in-an-early-stage-startup-for-frontend-team-a7a5e8ee9f4b)
 
-
 ### 3. Kampvuursessie
-
 Je gaat een kwalitatieve kampvuursessie houden om de samenwerking te evalueren en verbeterpunten te genereren om mee te nemen in je volgende samenwerking. Dit doen we in drie rondes.
 
-#### 1. Teamvragen ronde
-
+**1. Teamvragen ronde**
 Doe een rondje per vraag
 
 1. Hoe ging de samenwerking?
@@ -108,8 +105,7 @@ Doe een rondje per vraag
 3. Wat zouden we de volgende keer beter willen doen als team?
 4. Welke code conventies hebben we toegepast?
 
-#### 2. Individuele feedback
-
+**2. Individuele feedback**
 Geef feedback aan teamleden
 
 1. Hoe heb je mij als teamlid ervaren
@@ -117,18 +113,14 @@ Geef feedback aan teamleden
 3. Wat zou ik moeten veranderen om prettiger samen te werken
 4. Waar ben je trots op?
 
-#### 3. Verwerking
-
+**3. Verwerking**
 Verwerk de ontvangen en gegeven feedback in je `LEARNINGS.md`
 
-#### 4. Voorbereiding retrospect
-
-Voor vrijdag hebben jullie:
+### 4. Voorbereiding retrospect
 
 1. Squadpage, alle DoD's zijn afgevinkt
 2. Visitekaartje, alle DoD's zijn afgevinkt
-3. Kampvuursessie gedaan en verwerkt
-4. Portflow bewijslast klaar om te mappen op indicatoren
+3. Portflow bewijslast klaar om te mappen op indicatoren
 
 Portflow bewijslast:
 1. S13: Teamafspraken
