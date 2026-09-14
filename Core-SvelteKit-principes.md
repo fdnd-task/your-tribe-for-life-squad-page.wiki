@@ -17,7 +17,7 @@ De afgelopen weken heb je al kennis gemaakt met Svelte en Sveltekit door er zelf
 
 #### Consistentie met layouts
 
-Door layouts op een goede manier toe te passen hoef je jezelf niet te herhalen op alle pagina’s in jouw site. Alle *sjablonen* die op meerdere pagina’s gebruikt worden kan je in een `+layout.svelte` bestand plaatsen. Deze bestanden kunnen *genest* worden zodat je, ook bij meerdere secties op je site, een consistente layout afdwingt.
+Door layouts op een goede manier toe te passen hoef je jezelf niet te herhalen op alle pagina’s in jouw site. Alle *sjablonen* (ook wel templates) die op meerdere pagina’s gebruikt worden kan je in een `+layout.svelte` bestand plaatsen. Deze bestanden kunnen *genest* worden zodat je, ook bij meerdere secties op je site, een consistente layout afdwingt.
 
 ##### 🛠️ Opdracht 1 (individueel) - 15 minuten
 1. Pas in jouw visitekaartje `+layout.svelte` toe voor  het herhalende deel van jouw site (NB: ook als jouw visitekaartje uit 1 pagina bestaat is dit een goede oefening!).
