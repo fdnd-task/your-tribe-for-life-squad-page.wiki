@@ -16,9 +16,9 @@ Deze laatste paar dagen draait het om afronden, opleveren en reflecteren. Jullie
 
 ### Werkwijze
 
-Jullie kennen de readme al, issues sluiten, live zetten etc. Wat kunnen we doen om het naar een hoger niveau te tillen. Laten we samen een lijst maken. 
+Jullie kennen de readme al, issues sluiten, live zetten etc. Wat kunnen we doen om het naar een hoger niveau te tillen. We gaan samen een lijst maken, die we elke sprint gaan aanvullen met nieuwe kennis. 
 
-We gaan kijken naar welke code conventies & Git flow de FDND Agency aanhoudt, deze gaan jullie aanhouden vanaf sprint 14. 
+We gaan ook kijken naar welke code conventies & Git flow de FDND Agency aanhoudt, deze gaan jullie aanhouden vanaf sprint 14. 
 
 1. Oplevering
 2. Code conventies & Git flow
