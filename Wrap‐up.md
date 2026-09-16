@@ -35,42 +35,46 @@ Wat moet er in de oplevering zitten?
 
 Deze gaan we samen maken.
 
-<!--
-- [`README.md`](#readme)
-- [Alles moet getest zijn](#testen)
-- [Projectboard](#projectboard)
-- Live staan + live link
+```
+# Opleverlijst
+
+- LEARNINGS.md
+
+## Readme
+- Inhoudsopgave
+- Live link
+- Installatie instructies
+- Beschrijving van de site
+- Mockups van de site
+- Gebruik van de site
+- Bronnen
+- Designkeuzes
+- Kenmerken van de site (code)
+- Link naar code conventies
+- Link naar CONTRIBUTING.MD
+
+## Website
+- Dod's van de leertaak
+- RAPPE principes gechecked
+- Geen onnodige code gecomment
+- Refactoring (bijv. DRY)
+- Figma design met een styleguide
 - Geen open pull requests
+- Ingewikkelde code hebben code comments
+- JSDocs voor documentatie (nog niet verplicht)
+- Branches deleten die gemerged zijn
+- Halfafgemaakte taken, in issue beschrijven wat er nog afgemaakt aan moet worden en terug op de backlog. Branch mag blijven bestaan. 
 
-##### Projectboard
-- Moscow is toegepast
-- Issues in juiste fase
-- Issues sluiten
-- Backlog met issues die niet opgepakt worden
+## Projectboard
+- Nette label gebruik
+- Backlog, Epics, user stories, taken
+- Er zijn estimates
+- Issues zijn gesloten
+- Geen issues in progress en in review
+- Issues in de juiste kolommen
 
-##### Refactor
-- Structuur van je mappen
-- Netjes uitlijnen van code
-- Ongebruikte code is verwijderd
-- Ongebruikte files zijn verwijderd
-- Comments in code
-- Comments met bronnen
-- Conventies uit `CONTRIBUTING.md` zijn gehandhaafd
+```
 
-##### README
-- Informatie voor installatie
-- Omschrijving van het project
-- Ontwerpkeuzes uitleggen
-- Functionaliteiten uitleg
-
-##### Testen
-- Performance
-- A11y, tab, kleur, screenreader
-- User test
-- Responsive + Device test
-- Html validator
-
--->
 Maak issues aan van de onderdelen die je mist en neem ze mee op je projectboard. 
 
 ### 2. Code conventies & Git flow
