@@ -86,7 +86,7 @@ Dit gaat ervoor zorgen dat elk project dezelfde conventies aanhoudt en het makke
 Mis je iets in de conventies, maak dan een discussie op docs, dan kunnen we het samen verbeteren.
 
 **🛠️ Opdracht**: 
-1. Lees de conventies van FDND Agency door op [docs](https://docs.fdnd.nl/)
+1. Lees de conventies van FDND Agency door op [docs -> conventies](https://docs.fdnd.nl/conventies.html)
 2. Vergelijk nu jullie conventies met die van de Agency, schrijf de grootste verschillen op het bord
 3. Teken op het bord jullie Git flow en die van de Agency, wat valt jullie op? 
 4. Overleg met je team waarom jullie denken dat FDND Agency voor deze gitflow heeft gekozen
