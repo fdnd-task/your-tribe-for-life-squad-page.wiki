@@ -49,17 +49,17 @@ Voorbereiding (60 minuten):
 
 #### Bronnen
 
-- https://www.bram.us/2026/08/20/the-future-of-css-target-multiple-classes-with-the-class-prefix-selector/
-- https://www.matuzo.at/blog/2026/html-boilerplate
-- https://ishadeed.com/article/flex-wrap-balance/
-- https://www.bram.us/2026/07/30/styling-the-navigation-declarative-route-and-navigation-matching-in-css/
-- https://blog.master.dev/new-things-you-should-know-about-html-here-in-mid-2026/
-- https://www.craigabbott.co.uk/blog/2026/using-maths-to-balance-your-heading-styles
-- https://lea.verou.me/blog/2026/dark-mode-toggles-2/
-- https://ishadeed.com/article/flex-wrap-balance/
-- https://css-tricks.com/css-gap-decorations-now-available/
-- https://blog.master.dev/something-nobody-told-you-about-the-image-element-it-can-overflow/
-- https://ishadeed.com/article/lh-unit/
+- CoffeeTime: https://www.bram.us/2026/08/20/the-future-of-css-target-multiple-classes-with-the-class-prefix-selector/
+- Frank: https://www.matuzo.at/blog/2026/html-boilerplate
+- Bogomolova: https://ishadeed.com/article/flex-wrap-balance/
+- Team: https://www.bram.us/2026/07/30/styling-the-navigation-declarative-route-and-navigation-matching-in-css/
+- Semsettin: https://blog.master.dev/new-things-you-should-know-about-html-here-in-mid-2026/
+- The blowdryers: https://www.craigabbott.co.uk/blog/2026/using-maths-to-balance-your-heading-styles
+- JanJaap: https://lea.verou.me/blog/2026/dark-mode-toggles-2/
+- JJL: https://frontendchecklist.io/
+- The girls: https://css-tricks.com/css-gap-decorations-now-available/
+- Adeptus Technicus: https://blog.master.dev/something-nobody-told-you-about-the-image-element-it-can-overflow/
+- Chamaliyat: https://ishadeed.com/article/lh-unit/
 
 
 ### 💪 Extra uitdagingen
