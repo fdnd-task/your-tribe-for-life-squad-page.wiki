@@ -89,4 +89,4 @@ We hebben jullie ingedeeld bij Justus, Suus en Dorien. We willen jullie minimaal
 
 Zet de antwoorden in je learning journal.
 1. Wat neem je mee uit deze sprint dat je direct wilt toepassen in de volgende?
-2. Wat neem je mee uit de expertgroepen presentaties?
+2. Wat neem je mee uit het living standards artikel?
