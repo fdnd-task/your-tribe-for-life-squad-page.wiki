@@ -67,7 +67,7 @@ Voorbereiding (60 minuten):
 
 ## Coaching
 
-We hebben jullie ingedeeld bij Justus, Suus en Dorien. We willen jullie minimaal 1 keer zien voor de mid term.
+We hebben jullie ingedeeld bij Justus, Suus en Dorien. We willen jullie minimaal 1 keer zien voor de mid term. Coaching is geen moment om portflow te checken 😉. 
 
 | Justus | Dorien | Suus |
 |---|---|---|
