@@ -21,7 +21,7 @@ Vandaag staat in het teken van de squadpage en het visitekaartje tonen en bewijs
 1. Squadpage & Visitekaartje presenteren
 2. Bewijslast in portflow
 3. Living standards
-
+4. Coaching
 
 ### 1. Squadpage & visitekaartje presenteren
 
@@ -64,6 +64,26 @@ Voorbereiding (60 minuten):
 
 ### 💪 Extra uitdagingen
 - Schrijf op je i love web een samenvatting van het artikel dat je hebt uitgezocht en gepresenteerd
+
+## Coaching
+
+We hebben jullie ingedeeld bij Justus, Suus en Dorien. We willen jullie minimaal 1 keer zien voor de mid term.
+
+| Justus | Dorien | Suus |
+|---|---|---|
+| Mathijs | Semih | Jadon |
+| Mohamed | Heba | Nadira |
+| Sieuwke | Oumaima | Emre |
+| Kurollos | Thomas | Tjeerd |
+| Sven | Julian | Maarten |
+| Tin | Yassine | Bronx |
+| Kevin | Khitam | Isaac |
+| Mete | Tom | Angel |
+| Kate | Chama | Jasin |
+| Rowan | Ahlam | Luka |
+| Kayleigh | Gijs | Seb |
+| Akiko | Roxy | Lynn |
+| | Inez | |
 
 ### ✒️ Leervragen
 
